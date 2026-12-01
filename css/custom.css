@@ -26,3 +26,9 @@
 .nav-item.dropdown:hover .dropdown-menu {
   display: block;
 }
+
+.sponsor-logo {
+    max-height: 160px;
+    width: auto;
+    object-fit: contain;
+}
